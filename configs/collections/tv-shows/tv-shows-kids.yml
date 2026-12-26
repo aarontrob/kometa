@@ -338,11 +338,6 @@ collections:
     template:
       name: Collection - Hide Show
       show: 631
-  Godzilla Collection:
-    template:
-      name: Collection - Shows
-      show: '5246, 11100'
-      summary: 'Incredible, unstoppable titan of terror! Mightiest monster!'
   A Goofy Movie Collection:
     template:
       name: Collection - Hide Show
@@ -577,12 +572,6 @@ collections:
       name: Collection - Hide Show
       show: 5595
       sort_title: Mummy Collection
-  The Muppets Collection:
-    template:
-      name: Collection - Trakt List Custom Order
-      list: the-muppets-collection
-      sort_title: Muppets Collection
-      summary: The World's Most Lovable Puppets
   The Neverending Story Collection:
     template:
       name: Collection - Shows

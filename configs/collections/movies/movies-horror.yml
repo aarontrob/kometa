@@ -276,13 +276,6 @@ collections:
       collection: 547910
       sort_title: Creeper Collection
     label: Horror
-  Creepshow Collection:
-    template:
-      name: Collection - Movie
-      collection: 107725
-      movie: 356677
-      summary: The Most Fun You'll Ever Have... BEING SCARED!
-    label: Horror
   The Crow Collection:
     template:
       name: Collection - Movie
@@ -305,13 +298,6 @@ collections:
         they awake every woman of child bearing age is pregnant. The resulting
         children have the same strange blond hair, eyes and a strong connection
         to each other.
-    label: Horror
-  The Exorcist Collection:
-    template:
-      name: Collection - Trakt List Custom Order
-      list: the-exorcist-collection
-      sort_title: Exorcist Collection
-      summary: The Devil Inside
     label: Horror
   Firestarter Collection:
     template:
@@ -942,7 +928,6 @@ collections:
   Mirrors Collection: *ref_0
   The Mummy (Hammer) Collection: *ref_0
   The Mummy (Universal) Collection: *ref_0
-  Night of the Demons Collection: *ref_0
   The Nun Collection: *ref_0
   Open Water Collection: *ref_0
   Orphan Collection: *ref_0

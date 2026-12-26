@@ -158,11 +158,3 @@ collections:
       name: Collection - Hide Movie
       movie: 449176
   Bearcity Collection: *ref_0
-  Delete:
-    build_collection: false
-    smart_filter:
-      all:
-        release: 1
-    delete_collections_named:
-      - The Donald Strachey Collection
-      - 'Priscilla, Queen of the Desert Collection'

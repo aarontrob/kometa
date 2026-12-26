@@ -185,11 +185,6 @@ collections:
       summary: >-
         The adventures of "The Bad Guys". Are they really bad? Can they really
         be "Good Guys"?
-  Batman Collection:
-    template:
-      name: Search
-      title: 'Batman, Dark Knight'
-    summary: Justice is always Darkest before the Dawn.
   Beauty and the Beast Collection:
     template:
       name: Collection - Movie
@@ -527,12 +522,6 @@ collections:
         To save her father from death in the army, a young maiden secretly goes
         in his place and becomes one of China's greatest heroines in the
         process.
-  The Muppets Collection:
-    template:
-      name: Collection - Trakt List Custom Order
-      list: the-muppets-collection
-      sort_title: Muppets Collection
-      summary: The World's Most Lovable Puppets
   Night at the Museum Collection:
     template:
       name: Collection - Movie
