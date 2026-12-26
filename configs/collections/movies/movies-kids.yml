@@ -123,12 +123,6 @@ templates:
     label: <<label>>
     sort_title: <<sort_title>>
     summary: <<summary>>
-  Unmanaged:
-    label: Unmanaged
-    blank_collection: true
-  Unmanaged - Horror:
-    label: 'Unmanaged, Horror'
-    blank_collection: true
   Search:
     plex_search:
       title: <<title>>
@@ -145,9 +139,6 @@ templates:
     sort_title: <<sort_title>>
     summary: <<summary>>
     tmdb_show: <<show>>
-unmanaged: &ref_0
-  template:
-    name: Unmanaged
 collections:
   3 Ninjas Collection:
     template:
@@ -749,87 +740,3 @@ collections:
         Yogi Bear is a anthropomorphic animal character who has appeared in
         numerous comic books, animated television shows and films. He made his
         debut in 1958 as a supporting character in The Huckleberry Hound Show.
-  All Dogs Go to Heaven Collection: *ref_0
-  An American Tail Collection: *ref_0
-  Anastasia Collection: *ref_0
-  Angels in the ... Collection: *ref_0
-  The Angry Birds Collection: *ref_0
-  Atlantis Collection: *ref_0
-  Babe Collection: *ref_0
-  Balto Collection: *ref_0
-  Bambi Collection: *ref_0
-  Beethoven Collection: *ref_0
-  Beverly Hills Chihuahua Collection: *ref_0
-  The Brave Little Toaster Collection: *ref_0
-  Brother Bear Collection: *ref_0
-  Cheaper by the Dozen Collection: *ref_0
-  The Cheetah Girls Collection: *ref_0
-  Chicken Run Collection: *ref_0
-  Cloudy with a Chance of Meatballs Collection: *ref_0
-  The Croods Collection: *ref_0
-  Curious George Collection: *ref_0
-  DC Super Hero Girls Collection: *ref_0
-  Dennis the Menace Collection: *ref_0
-  Descendants Collection: *ref_0
-  Despicable Me Collection: *ref_0
-  Disney Buddies Collection: *ref_0
-  The Emperor's New Groove Collection: *ref_0
-  Enchanted Collection: *ref_0
-  Fantasia Collection: *ref_0
-  FernGully Collection: *ref_0
-  The Fox and the Hound Collection: *ref_0
-  Free Willy Collection: *ref_0
-  George of the Jungle Collection: *ref_0
-  Gnomeo & Juliet Collection: *ref_0
-  Good Burger Collection: *ref_0
-  A Goofy Movie Collection: *ref_0
-  Goosebumps Collection: *ref_0
-  The Gruffalo Collection: *ref_0
-  Halloweentown Collection: *ref_0
-  Happy Feet Collection: *ref_0
-  High School Musical Collection: *ref_0
-  Homeward Bound Collection: *ref_0
-  'Honey, I Shrunk the Kids Collection': *ref_0
-  The Hunchback of Notre Dame Collection: *ref_0
-  Johnny Tsunami Collection: *ref_0
-  The Karate Kid Collection: *ref_0
-  A Kid in... Collection: *ref_0
-  The Land Before Time Collection: *ref_0
-  Life-Size Collection: *ref_0
-  Maleficent Collection: *ref_0
-  The Mighty Ducks Collection: *ref_0
-  Moana Collection: *ref_0
-  Mr. Boogedy Collection: *ref_0
-  The Neverending Story Collection: *ref_0
-  The Nut Job Collection: *ref_0
-  Open Season Collection: *ref_0
-  Pee-wee's Collection: *ref_0
-  Percy Jackson Collection: *ref_0
-  Peter Rabbit Collection: *ref_0
-  Planes Collection: *ref_0
-  Pocahontas Collection: *ref_0
-  Prehysteria Collection: *ref_0
-  Prep & Landing Collection: *ref_0
-  The Princess Diaries Collection: *ref_0
-  Puss in Boots Collection: *ref_0
-  The Rescuers Collection: *ref_0
-  Richie Rich Collection: *ref_0
-  Rio Collection: *ref_0
-  The Sandlot Collection: *ref_0
-  Santa Paws Collection: *ref_0
-  The Secret Of NIMH Collection: *ref_0
-  Short Circuit Collection: *ref_0
-  Sing Collection: *ref_0
-  The Snowman Collection: *ref_0
-  Space Jam Collection: *ref_0
-  Stuart Little Collection: *ref_0
-  Surf's Up Collection: *ref_0
-  Teen Titans Go! Collection: *ref_0
-  Timon and Pumbaa Collection: *ref_0
-  Tinker Bell Collection: *ref_0
-  White Fang Collection: *ref_0
-  Witch Mountain Collection: *ref_0
-  Woody Woodpecker Collection: *ref_0
-  Wreck-It Ralph Collection: *ref_0
-  Zenon Collection: *ref_0
-  Zog Collection: *ref_0

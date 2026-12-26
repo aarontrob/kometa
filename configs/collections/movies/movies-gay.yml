@@ -123,12 +123,6 @@ templates:
     label: <<label>>
     sort_title: <<sort_title>>
     summary: <<summary>>
-  Unmanaged:
-    label: Unmanaged
-    blank_collection: true
-  Unmanaged - Horror:
-    label: 'Unmanaged, Horror'
-    blank_collection: true
   Search:
     plex_search:
       title: <<title>>
@@ -145,9 +139,6 @@ templates:
     sort_title: <<sort_title>>
     summary: <<summary>>
     tmdb_show: <<show>>
-unmanaged: &ref_0
-  template:
-    name: Unmanaged
 collections:
   Donald Strachey Mysteries:
     template:
@@ -157,4 +148,3 @@ collections:
     template:
       name: Collection - Hide Movie
       movie: 449176
-  Bearcity Collection: *ref_0

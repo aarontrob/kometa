@@ -123,12 +123,6 @@ templates:
     label: <<label>>
     sort_title: <<sort_title>>
     summary: <<summary>>
-  Unmanaged:
-    label: Unmanaged
-    blank_collection: true
-  Unmanaged - Horror:
-    label: 'Unmanaged, Horror'
-    blank_collection: true
   Search:
     plex_search:
       title: <<title>>
@@ -145,9 +139,6 @@ templates:
     sort_title: <<sort_title>>
     summary: <<summary>>
     tmdb_show: <<show>>
-unmanaged: &ref_0
-  template:
-    name: Unmanaged
 collections:
   28 Days/Weeks Later Collection:
     template:
@@ -834,150 +825,3 @@ collections:
     sync_mode: append
     only_run_on_create: true
     label: Horror
-  30 Days of Night Collection: *ref_0
-  47 Meters Down Collection: *ref_0
-  976-EVIL Collection: *ref_0
-  All Hallow's Eve Collection: *ref_0
-  Alligator Collection: *ref_0
-  Alone in the Dark Collection: *ref_0
-  American Psycho Collection: *ref_0
-  An American Werewolf Collection: *ref_0
-  Annabelle Collection: *ref_0
-  The Ape Woman Collection: *ref_0
-  Bats Collection: *ref_0
-  Battle Royale Collection: *ref_0
-  The Birds Collection: *ref_0
-  Blair Witch Collection: *ref_0
-  Blood Feast Collection: *ref_0
-  Boggy Creek Collection: *ref_0
-  The Boogey Man Collection: *ref_0
-  The Boogeyman Collection: *ref_0
-  The Boy Collection: *ref_0
-  C.H.U.D. Collection: *ref_0
-  Candyman Collection: *ref_0
-  Carnosaur Collection: *ref_0
-  Cat People Collection: *ref_0
-  The Cell Collection: *ref_0
-  Children of the Corn Collection: *ref_0
-  Class of Nuke 'Em High Collection: *ref_0
-  The Collector Collection: *ref_0
-  The Conjuring Collection: *ref_0
-  Count Yorga Collection: *ref_0
-  The Craft Collection: *ref_0
-  Creep Collection: *ref_0
-  Critters Collection: *ref_0
-  The Curse Collection (1987-1991): *ref_0
-  Dark Night of the Scarecrow Collection: *ref_0
-  Deep Blue Sea Collection: *ref_0
-  Demonic Toys Collection: *ref_0
-  Demons Collection: *ref_0
-  The Dentist Collection: *ref_0
-  The Descent Collection: *ref_0
-  The Devil's Carnival Collection: *ref_0
-  Doctor X Collection: *ref_0
-  Don't Breathe Collection: *ref_0
-  Dr. Phibes Collection: *ref_0
-  Dracula (Hammer) Collection: *ref_0
-  Dracula (Universal) Collection: *ref_0
-  Dracula 2000 Collection: *ref_0
-  Elvira Collection: *ref_0
-  Escape Room Collection: *ref_0
-  Fear Street Collection: *ref_0
-  Feast Collection: *ref_0
-  Final Destination Collection: *ref_0
-  Frankenstein (Hammer) Collection: *ref_0
-  Frankenstein (Universal) Collection: *ref_0
-  The Frogtown Collection: *ref_0
-  From Beyond Collection: *ref_0
-  From Dusk Till Dawn Collection: *ref_0
-  The Gate Collection: *ref_0
-  Ghoulies Collection: *ref_0
-  Ginger Snaps Collection: *ref_0
-  Grave Encounters Collection: *ref_0
-  The Gremlins Collection: *ref_0
-  Grizzly Collection: *ref_0
-  Happy Death Day Collection: *ref_0
-  Hatchet Collection: *ref_0
-  Haunting in Connecticut Collection: *ref_0
-  Hell House LLC Collection: *ref_0
-  'Henry: Portrait of a Serial Killer Collection': *ref_0
-  Hidden Collection: *ref_0
-  Hostel Collection: *ref_0
-  House Collection: *ref_0
-  House of the Dead Collection: *ref_0
-  The Howling Collection: *ref_0
-  The Human Centipede Collection: *ref_0
-  I Know What You Did Last Summer Collection: *ref_0
-  Inner Sanctum Mysteries Collection: *ref_0
-  Insidious Collection: *ref_0
-  The Invisible Man Collection: *ref_0
-  Jack Frost Collection: *ref_0
-  Jeepers Creepers Collection: *ref_0
-  Joy Ride Collection: *ref_0
-  Ju-on Collection: *ref_0
-  Killer Tomatoes! Collection: *ref_0
-  The Kolchak Collection: *ref_0
-  Lake Placid Collection: *ref_0
-  The Lawnmower Man Collection: *ref_0
-  Lost Boys Collection: *ref_0
-  The Mangler Collection: *ref_0
-  Maniac Cop Collection: *ref_0
-  The Messengers Collection: *ref_0
-  Mimic Collection: *ref_0
-  Mirror Mirror Collection: *ref_0
-  Mirrors Collection: *ref_0
-  The Mummy (Hammer) Collection: *ref_0
-  The Mummy (Universal) Collection: *ref_0
-  The Nun Collection: *ref_0
-  Open Water Collection: *ref_0
-  Orphan Collection: *ref_0
-  Ouija Collection: *ref_0
-  Phantasm Collection: *ref_0
-  Prom Night Collection: *ref_0
-  The Prophecy Collection: *ref_0
-  Pulse Collection: *ref_0
-  Pumpkinhead Collection: *ref_0
-  Puppet Master Collection: *ref_0
-  The Purge Collection: *ref_0
-  Quarantine Collection: *ref_0
-  Quatermass (Hammer series): *ref_0
-  Re-Animator Collection: *ref_0
-  The Ring Collection: *ref_0
-  Ring Collection: *ref_0
-  The Rocky Horror Picture Show Collection: *ref_0
-  Rosemary's Baby Collection: *ref_0
-  Saw Collection: *ref_0
-  Scanners Collection: *ref_0
-  Scanner Cop Collection: *ref_0
-  Scare Package Collection: *ref_0
-  Scary Movie Collection: *ref_0
-  Scary Stories to Tell in the Dark Collection: *ref_0
-  Screamers Collection: *ref_0
-  See No Evil Collection: *ref_0
-  Silent Hill Collection: *ref_0
-  Sinister Collection: *ref_0
-  Sometimes They Come Back Collection: *ref_0
-  Sorority Babes Collection: *ref_0
-  Stir of Echoes Collection: *ref_0
-  Swamp Thing Collection: *ref_0
-  Terrifier Collection: *ref_0
-  Tremors Collection: *ref_0
-  Trilogy of Terror Collection: *ref_0
-  The Unnamable Collection: *ref_0
-  Urban Legend Collection: *ref_0
-  Vacancy Collection: *ref_0
-  The Vampire Chronicles Collection: *ref_0
-  Vampires Collection: *ref_0
-  Warlock Collection: *ref_0
-  Watchers Collection: *ref_0
-  Waxwork Collection: *ref_0
-  White Noise Collection: *ref_0
-  Winnie-the-Pooh (Horror) Collection: *ref_0
-  Wishmaster Collection: *ref_0
-  Witchboard Collection: *ref_0
-  Wolf Creek Collection: *ref_0
-  WolfCop Collection: *ref_0
-  Wrong Turn Collection: *ref_0
-  X Collection: *ref_0
-  Xtro Collection: *ref_0
-  Zombieland Collection: *ref_0
